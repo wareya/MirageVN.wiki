@@ -25,7 +25,7 @@ Plays background ambiance. No associated signal.
 ### set_bg(bg : Texture = null, instant : bool = false, no_textbox_hide = false):
 Fades to a new background. Handles panning transforms gracefully.
 
-The new background will have aclean panning transform; you will need to re-apply the panning
+The new background will have a clean panning transform; you will need to re-apply the panning
 transform with `set_bg_transform_2[_target]` for the  target bg to be transformed.
 
 
@@ -68,12 +68,12 @@ Sets just the end transform of the next, or being-transitioned-towards, backgrou
 # Tachie (standing sprites)
 
 ### set_tachie_zoom(slot : int, zoom : float):
-Sets how zeoomed-in a tachie is, in base resolution pixels. There is a transition.
+Sets how zoomed-in a tachie is, in base resolution pixels. There is a transition.
 
 Note: if you want certain tachie to render over other tachie, you need to reposition them within
 their parent node. "Later" children of their parent node will render above "earlier" children.
 
-As such, becausae Tachie1 is at the bottom by default, it will render above other tachie
+As such, because Tachie1 is at the bottom by default, it will render above other tachie
 by default, even if it has less zoom.
 
 The base zoom and position of all tachie are defined in the `anim_default` variable
@@ -203,7 +203,7 @@ Use pageflip_NVL to manually clear the textbox and create a new page.
 Switches to NVL mode. The textbox will be small and replace its full text when updated.
 
 
-### textbox_set_typin(onoff : bool):
+### textbox_set_typein(onoff : bool):
 Sets whether the type-in effect happens for newly-added text.
 
 
