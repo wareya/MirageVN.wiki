@@ -91,6 +91,38 @@ Sets just the end transform of the next, or being-transitioned-towards, backgrou
 
 # Tachie (standing sprites)
 
+### set_tachie
+Syntax: `set_tachie(slot : int, tachie : Texture, animation : String = "", no_textbox_hide = false, time : float = -1)`
+
+Changes a tachie and optionally performs an animation during the transition.
+
+By default, there are only five available tachie slots, from 1 to 5. To add more slots, edit `Manager`'s Scene node to contain more identical Tachie nodes, then add them to the `tachie_slots` and `tachie_owners` variables in `Manager.gd`.
+
+Pass `null` as the tachie sprite texture to hide the tachie slot/make it invisible.
+
+Manager will emit the "tachie_finished" signal when the transition/animation finishes.
+
+Animations are defined in `res://singletons/Tachie.gd`, in the `special_anims` variable and
+the `play_animation()` function.
+
+
+### do_tachie_animation
+Syntax: `do_tachie_animation(slot : int, animation : String, time : float = -1)`
+
+Makes a tachie (standing sprite) perform an animation. The current sprite will be retained.
+
+Manager will emit the "tachie_finished" signal when the animation finishes.
+
+
+### set_tachie_owner
+Syntax: `set_tachie_owner(slot : int, identity : String)`
+
+Sets the owner of a given tachie.
+
+Used by the textbox identity system if an identity icon can't be found.
+
+Note: the identity system is a huge hack. If you're making a full-size game, you should replace it.
+
 ### set_tachie_zoom
 Syntax: `set_tachie_zoom(slot : int, zoom : float)`
 
@@ -98,6 +130,7 @@ Sets how zoomed-in a tachie is, in base resolution pixels. There is a transition
 
 Note: if you want certain tachie to render over other tachie, you need to reposition them within
 their parent node. "Later" children of their parent node will render above "earlier" children.
+You can do this in code.
 
 As such, because Tachie1 is at the bottom by default, it will render above other tachie
 by default, even if it has less zoom.
@@ -132,37 +165,6 @@ Causes a tachie to be flipped starting with the target of the next/current tachi
 
 This is retained past future transitions. To unflip the tachie, you must call this again with
 false in the second argument slot.
-
-
-### set_tachie
-Syntax: `set_tachie(slot : int, tachie : Texture, animation : String = "", no_textbox_hide = false, time : float = -1)`
-
-Changes a tachie and optionally performs an animation during the transition.
-
-Pass `null` as the tachie sprite texture to hide the tachie slot/make it invisible.
-
-Manager will emit the "tachie_finished" signal when the transition/animation finishes.
-
-Animations are defined in `res://singletons/Tachie.gd`, in the `special_anims` variable and
-the `play_animation()` function.
-
-
-### do_tachie_animation
-Syntax: `do_tachie_animation(slot : int, animation : String, time : float = -1)`
-
-Makes a tachie (standing sprite) perform an animation. The current sprite will be retained.
-
-Manager will emit the "tachie_finished" signal when the animation finishes.
-
-
-### set_tachie_owner
-Syntax: `set_tachie_owner(slot : int, identity : String)`
-
-Sets the owner of a given tachie.
-
-Used by the textbox identity system if an identity icon can't be found.
-
-Note: the identity system is a huge hack. If you're making a full-size game, you should replace it.
 
 
 ### animate_tachie
