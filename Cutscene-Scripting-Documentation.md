@@ -159,8 +159,9 @@ Syntax: `set_tachie_next_flipped(slot : int, flipped : bool = true)`
 
 Call right after set_tachie, e.g.
 
-   Manager.set_tachie(1, tachie_normal, "center")
-   Manager.set_next_tachie_flipped(1)
+    Manager.set_tachie(1, tachie_normal, "center")
+    Manager.set_next_tachie_flipped(1)
+
 Causes a tachie to be flipped starting with the target of the next/current tachie transition.
 
 This is retained past future transitions. To unflip the tachie, you must call this again with
@@ -180,7 +181,7 @@ Syntax: `stop_tachie(slot : int)`
 
 Forces a tachie to skip to the end of its transition. Does not reset it.
 
-Rarely used. Might be broken.
+Probably broken.
 
 
 ### hide_tachie
@@ -190,7 +191,7 @@ Hides a specific tachie. Does not reset it.
 
 No associated signal.
 
-Rarely used. Might be broken.
+Broken.
 
 
 ### hide_all_tachie
@@ -200,7 +201,7 @@ Fades out all tachie. Does not reset them.
 
 No associated signal.
 
-Rarely used. Might be broken.
+Broken.
 
 
 # Visual Presentation
