@@ -33,8 +33,8 @@ Syntax: `set_bg(bg : Texture = null, instant : bool = false, no_textbox_hide = f
 
 Fades to a new background. Handles panning transforms gracefully.
 
-The new background will have a clean panning transform; you will need to re-apply the panning
-transform with `set_bg_transform_2` or `set_bg_transform_2_target` for the  target bg to be transformed.
+The new background will have a clean panning transform. If you want the target bg to be transformed,
+you will need to re-apply the panning transform with `set_bg_transform_2` or `set_bg_transform_2_target`.
 
 
 ### set_bg_fade_mask
