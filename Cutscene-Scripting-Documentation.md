@@ -171,37 +171,25 @@ false in the second argument slot.
 ### animate_tachie
 Syntax: `animate_tachie(slot : int, animation : String = "")`
 
-Makes a tachie play a particular animation.
-
-Rarely used. Might be broken.
+Do not use. Probably broken.
 
 
 ### stop_tachie
 Syntax: `stop_tachie(slot : int)`
 
-Forces a tachie to skip to the end of its transition. Does not reset it.
-
-Probably broken.
+Do not use. Probably broken.
 
 
 ### hide_tachie
 Syntax: `hide_tachie(slot : int)`
 
-Hides a specific tachie. Does not reset it.
-
-No associated signal.
-
-Broken.
+Do not use. Broken.
 
 
 ### hide_all_tachie
 Syntax: `hide_all_tachie()`
 
-Fades out all tachie. Does not reset them.
-
-No associated signal.
-
-Broken.
+Do not use. Broken.
 
 
 # Visual Presentation
